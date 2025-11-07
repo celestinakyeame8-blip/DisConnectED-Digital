@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DisConnectED Digital</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Header -->
+  <header id="home">
+    <div class="container">
+      <h1>DisConnectED Digital</h1>
+      <p>Bridging gaps with innovative digital solutions.</p>
+      <a href="#about" class="button">Learn More</a>
+    </div>
+  </header>
+
+  <!-- About Section -->
+  <section id="about" class="container">
+    <h2>About the Project</h2>
+    <p>
+      DisConnectED Digital is a project focused on creating accessible digital solutions for modern challenges.
+      It leverages cutting-edge technologies to deliver user-friendly, scalable, and efficient solutions for digital engagement.
+    </p>
+  </section>
+
+  <!-- Technologies Section -->
+  <section id="technologies" class="container">
+    <h2>Technologies Used</h2>
+    <ul>
+      <li>HTML5, CSS3, JavaScript</li>
+      <li>React / Node.js (optional)</li>
+      <li>APIs & Cloud Services</li>
+      <li>Responsive Design</li>
+    </ul>
+  </section>
+
+  <!-- Demo Section -->
+  <section id="demo" class="container">
+    <h2>Project Demo</h2>
+    <p>Check out the live demo or GitHub repository:</p>
+    <a href="https://github.com/yourusername/DisConnectED-Digital" target="_blank" class="button">View on GitHub</a>
+  </section>
+
+  <!-- Screenshot Section -->
+  <section id="screenshot" class="container">
+    <h2>Project Screenshot</h2>
+    <img src="screenshot.png" alt="DisConnectED Digital Screenshot" class="project-img">
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 DisConnectED Digital | Designed for LinkedIn Showcase</p>
+      <a href="#home" class="button small">Back to Top</a>
+    </div>
+  </footer>
+
+  <!-- Smooth Scrolling -->
+  <script>
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+          behavior: 'smooth'
+        });
+      });
+    });
+  </script>
+
+</body>
+</html>
